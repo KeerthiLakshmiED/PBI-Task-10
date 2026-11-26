@@ -47,20 +47,6 @@ The goal of this project is to present house sales data in an intuitive, visuall
 
 ---
 
-## 🧮 Data Preparation & DAX Measures
-
-The underlying dataset was cleaned and formatted in **Power Query** (handling data types, null values, and categorical formatting for waterfront flags). Core metrics were built using **DAX**:
-
-```dax
-Total Sales = SUM('HouseSales'[price])
-
-Total Properties Sold = COUNTROWS('HouseSales')
-
-Average Sale Price = AVERAGE('HouseSales'[price])
-```
-
----
-
 ## 🎨 Design & UI/UX Highlights
 
 * **Glassmorphism Layout:** Layered, translucent glass-like panels created using custom Power BI shapes and subtle borders.
